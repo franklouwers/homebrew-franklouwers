@@ -31,6 +31,3 @@ For [various reasons](https://github.com/Homebrew/homebrew-cask/issues/59021),
 the "official" eid tap for Homebrew was archived. The maintainer [isn't
 happy](https://github.com/Homebrew/homebrew-cask/pull/65165#issuecomment-504672465) to add the eid Casks to one of the "official" casks.
 
-### What else is in there?
-
-- [my fork of kube-ps1](https://github.com/franklouwers/kube-ps1)
